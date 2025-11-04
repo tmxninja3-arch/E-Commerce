@@ -114,7 +114,7 @@ function Products() {
     <>
       <div className="container-fluid p-2">
         <div className="row">
-          <div className="col-8">
+          <div className="col-8 ">
             <div className="container p-2">
               <form>
                 <input
@@ -155,7 +155,8 @@ function Products() {
 
       <div className="row ">
         {fil.map((item) => (
-            <div className="col-3" key={item.id}>
+            <div className="col-xl-3  col-lg-4 col-md-6 col-sm-12 " key={item.id}>
+              git 
               <div className="card p-3 mt-3">
                 <img
                   className="card-img-top"
